@@ -34,6 +34,7 @@ import Jupyter from "../assets/Jupyter.png";
 import Arduino from "../assets/arduino.png";
 import MySQL from "../assets/MySQL.png";
 import Tableau from "../assets/tableau.png";
+import Dataiku from "../assets/dataiku.png";
 import Netlify from "../assets/netlify.png";
 import Drive from "../assets/GDrive.png";
 import MSO from "../assets/msoffice.png";
@@ -73,6 +74,7 @@ const skillCategories = [
       { name: "Seaborn", description: "Statistical data visualization with high‑level APIs", image: Seaborn },
       { name: "Plotly", description: "Interactive charts and dashboards for data stories", image: Plotly },
       { name: "Tableau", description: "Business dashboards and visual analytics", image: Tableau },
+      { name: "Dataiku", description: "Data pipelines, visual ML, model deployment and dashboards", image: Dataiku },
       { name: "Word2Vec", description: "Training and using word embeddings for text representation", image: Word2Vec },
       { name: "NLTK", description: "Text preprocessing and classical NLP pipelines", image: NLTK },
       { name: "spaCy", description: "Production‑ready NLP for entities, syntax, and more", image: SpaCy },

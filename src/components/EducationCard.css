@@ -2,7 +2,7 @@
 .edu-card {
   background-color: var(--card-bg);
   color:            var(--text-primary);
-  max-width:        45%;
+  max-width:        900px;
   border-radius:    10px;
   padding:          20px;
   margin:           20px auto;

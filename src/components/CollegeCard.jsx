@@ -11,8 +11,8 @@ export default function CollegeCard() {
         </div>
         <div className="edu-right">
           <h3>Integral University, Lucknow, Uttar Pradesh, India</h3>
-          <p className="edu-subtitle">B.Tech – Computer Science and Engineering (2023–2027)</p>
-          <p className="edu-subtitle">Ongoing 7th Semester</p>
+          <p className="edu-subtitle">Bachelor of Technology – Computer Science and Engineering</p>
+          <p className="edu-subtitle">(2023–2027) - Ongoing 7th Semester</p>
         </div>
       </div>
 
